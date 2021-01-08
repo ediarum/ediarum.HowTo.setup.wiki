@@ -27,7 +27,6 @@ Linguistic guidelines:
 * Make clear who has done something or should do something.
 * For instructions, use the imperative clause, e.g. "Open the xy.", „Öffnen Sie xy.“
   * Not: "Opening the xy." "xy öffnen."
-
 * Do not use "Please", "Bitte", e.g. "Open the xy." "Öffnen Sie xy."
   * Not: "Please open the xy." "Öffnen Sie bitte xy."
 * Avoid "glue text":  https://www.oxygenxml.com/dita/styleguide/webhelp-feedback/#Artefact/Language_and_Punctuation/c_Glue_Text.html
