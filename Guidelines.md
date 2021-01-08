@@ -29,7 +29,7 @@ Linguistic guidelines:
   * Not: "Opening the xy." "xy öffnen."
 
 * Do not use "Please", "Bitte", e.g. "Open the xy." "Öffnen Sie xy."
-** Not: "Please open the xy." "Öffnen Sie bitte xy."
+  * Not: "Please open the xy." "Öffnen Sie bitte xy."
 * Avoid "glue text":  https://www.oxygenxml.com/dita/styleguide/webhelp-feedback/#Artefact/Language_and_Punctuation/c_Glue_Text.html
 * [Guidelines for topic titles](https://www.oxygenxml.com/dita/styleguide/webhelp-feedback/#Artefact/Language_and_Punctuation/c_Writing_Meaningful_Titles.html)
 * [Guidelines for paragraphs <p>](https://www.oxygenxml.com/dita/styleguide/webhelp-feedback/#Artefact/Language_and_Punctuation/c_Crafting_Paragraphs.html)
@@ -39,8 +39,8 @@ Linguistic guidelines:
 The files and folders in our DITA project are structured for localization purposes. Additionally, the topics are named and structured in a way to ensure meaningful URLs in the automatically generated output. We considered the following guidelines for our file and folder management:
 
 * Folder structure for localization:
-** https://blog.oxygenxml.com/topics/translating_your_dita_project.html
-** https://ditatranslation.com/articles/organize_files.html
+  * https://blog.oxygenxml.com/topics/translating_your_dita_project.html
+  * https://ditatranslation.com/articles/organize_files.html
 * [Guidelines file names](https://www.oxygenxml.com/dita/styleguide/webhelp-feedback/#Artefact/Language_and_Punctuation/c_Crafting_Paragraphs.html)
 * [Guidelines folder structure](https://www.oxygenxml.com/dita/styleguide/webhelp-feedback/#Artefact/Documentation_Process/c_File_and_Folder_Structure.html)
 
@@ -51,9 +51,9 @@ We recommend the following tips for graphics in DITA: https://joepairman.com/pos
 Our guidelines for graphics in the ediarum Setup manual:
 
 * Preferred formats: svg, png
-** From the [DITA Style Guide](https://www.oxygenxml.com/dita/styleguide/webhelp-feedback/Artefact/Graphics_and_Figures/c_Image_File_Types.html): Unless you have specific reasons for choosing other formats, you should use SVG for line drawings and diagrams. Likewise, for photographs, use JPG with zero or low compression, particularly if you will be publishing to print formats. For other purposes, you should prefer PNG. If your publishing process does not support SVG, you may have to use PNG instead. However, a better approach is to use a publishing process which supports SVG. 
+  * From the [DITA Style Guide](https://www.oxygenxml.com/dita/styleguide/webhelp-feedback/Artefact/Graphics_and_Figures/c_Image_File_Types.html): Unless you have specific reasons for choosing other formats, you should use SVG for line drawings and diagrams. Likewise, for photographs, use JPG with zero or low compression, particularly if you will be publishing to print formats. For other purposes, you should prefer PNG. If your publishing process does not support SVG, you may have to use PNG instead. However, a better approach is to use a publishing process which supports SVG. 
 * Before editing a screenshot (e.g. to highlight an area), save the original screenshot in the ../images/img_prep folder.
-** This is for easier maintenance: Some screenshot require much preparational effort (e.g. for setting up the infrastructure and the required software settings). You will want to save yourself the time when you need to re-edit the screenshot in the future. 
+  * This is for easier maintenance: Some screenshot require much preparational effort (e.g. for setting up the infrastructure and the required software settings). You will want to save yourself the time when you need to re-edit the screenshot in the future. 
 * For highligting areas in screenshots, use red (e00000) rectangles, 4px width
 * Graphic file names: Use the name of the software component as first part of the name. E.g.: oxygen_DB-verbindung.png
 * Responsive design: Readers will often look at both the manual and their eXist or Oxygen application on one screen. A narrow window (e.g. left half of the screen) must display the complete graphic and instructional text in a meaningful manner.
@@ -63,18 +63,18 @@ Our guidelines for graphics in the ediarum Setup manual:
 When creating screenshots, use the following settings and default values:
 
 * eXist db:
-** Use a db instance with the default Apps. No additional Apps.
-** Do not include the URL in the screenshot.
+  * Use a db instance with the default Apps. No additional Apps.
+  * Do not include the URL in the screenshot.
 * Oxygen Author:
-** Version 19 oder 20
-** for the German Setup manual (DE): German GUI
-** for the Spanish manual (ES): English GUI (Oxygen does not provide a Spanish GUI)
+  * Version 19 oder 20
+  * for the German Setup manual (DE): German GUI
+  * for the Spanish manual (ES): English GUI (Oxygen does not provide a Spanish GUI)
 
 Default values for the Oxygen setup in the German Setup manual:
 
 * *MeineEdition*: Name für Projekte, Framework, etc.
-** Framework: ediarum.meineEdition.framework
-** Arbeitsordner: frameworks
+  * Framework: ediarum.meineEdition.framework
+  * Arbeitsordner: frameworks
 
 ### Graphics in the XML structure
 
@@ -82,7 +82,7 @@ We recommend the following guidelines:
 
 * From the [DITA Style Guide](https://www.oxygenxml.com/dita/styleguide/webhelp-feedback/Artefact/Graphics_and_Figures/c_Figures_or_Images.html): Although images can be placed in a DITA topic as image elements without a surrounding figure element, figures are generally the best way to structure graphics and other illustrations. The exception is for simple inline images (that is, images that are part of the flow of the text), where an independent image element should be used.
 * Screenshot for a <step> (in task topics): step/info/fig/image Note: If the publication output contains a label for <info>, then using step/info/fig/image ist not the ideal way. But as of writing this, we stick to this practice.
-** An alternative approach could be the following: <stepxmp> (stepexample). See [DITA Style Guide](https://www.oxygenxml.com/dita/styleguide/webhelp-feedback/Artefact/Syntax_and_Markup/c_Images_within_Steps.html)
+  * An alternative approach could be the following: <stepxmp> (stepexample). See [DITA Style Guide](https://www.oxygenxml.com/dita/styleguide/webhelp-feedback/Artefact/Syntax_and_Markup/c_Images_within_Steps.html)
 
 ## git
 
