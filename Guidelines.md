@@ -6,7 +6,7 @@ Some aspects are especially relevant in our context. This page lists guidelines 
 
 * [Information architecture](#information-architecture)
 
-## [Information architecture](#information-architecture)
+## Information architecture
 
 The manual is a task-oriented web help according to the [DITA Style Guide](https://www.oxygenxml.com/dita/styleguide/webhelp-feedback/) standards. At [TELOTA](https://www.bbaw.de/en/bbaw-digital/telota), we use the [Oxygen XML editor](https://www.oxygenxml.com) to write and publish the manual. But you can use any other XML editor and any other DITA publishing tool.
 
