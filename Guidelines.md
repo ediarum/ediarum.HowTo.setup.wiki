@@ -2,7 +2,7 @@
 
 The ediarum Setup manual roughly follows the principles of [DITA](http://docs.oasis-open.org/dita/dita/v1.3/dita-v1.3-part3-all-inclusive.html) writing and of [technical writing](https://developers.google.com/tech-writing).
 
-Some aspects are especially relevant in our context. This page lists guidelines for these issues.
+Some aspects are especially relevant in our context. This page lists guidelines for these aspects.
 
 * [Information architecture](#information-architecture)
 * [Linguistic Guidelines](#linguistic-guidelines)
