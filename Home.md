@@ -11,9 +11,11 @@ If you have questions, feedback or suggestions to this style guide, open an issu
 
 Happy writing!
 
-Contents:
+---
 
-*[Guidelines](https://github.com/ediarum/ediarum.HowTo.setup/wiki/Guidelines):
+**CONTENTS**
+
+* [Guidelines](https://github.com/ediarum/ediarum.HowTo.setup/wiki/Guidelines):
   * [Information architecture](https://github.com/ediarum/ediarum.HowTo.setup/wiki/Guidelines#information-architecture)
   * [Linguistic Guidelines](https://github.com/ediarum/ediarum.HowTo.setup/wiki/Guidelines#linguistic-guidelines)
   * [Files and folders](https://github.com/ediarum/ediarum.HowTo.setup/wiki/Guidelines#files-and-folders)
