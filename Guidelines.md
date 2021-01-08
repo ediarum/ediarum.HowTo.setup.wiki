@@ -27,6 +27,7 @@ Linguistic guidelines:
 * Make clear who has done something or should do something.
 * For instructions, use the imperative clause, e.g. "Open the xy.", „Öffnen Sie xy.“
 ** Not: "Opening the xy." "xy öffnen."
+
 * Do not use "Please", "Bitte", e.g. "Open the xy." "Öffnen Sie xy."
 ** Not: "Please open the xy." "Öffnen Sie bitte xy."
 * Avoid "glue text":  https://www.oxygenxml.com/dita/styleguide/webhelp-feedback/#Artefact/Language_and_Punctuation/c_Glue_Text.html
@@ -35,7 +36,7 @@ Linguistic guidelines:
 
 ## Files and folders
 
-The files and folders in our DITA project are structured for localization purposes. Additionally, the topics are named and structured in a way to ensure meaningful URLs in the automatically generated output. We considered the following guidelines when creating our file and folder management:
+The files and folders in our DITA project are structured for localization purposes. Additionally, the topics are named and structured in a way to ensure meaningful URLs in the automatically generated output. We considered the following guidelines for our file and folder management:
 
 * Folder structure for localization:
 ** https://blog.oxygenxml.com/topics/translating_your_dita_project.html
