@@ -5,6 +5,12 @@ The ediarum Setup manual roughly follows the principles of [DITA](http://docs.oa
 Some aspects are especially relevant in our context. This page lists guidelines for these issues.
 
 * [Information architecture](#information-architecture)
+* [Linguistic Guidelines](#linguistic-guidelines)
+* [Files and folders](#files-and-folders)
+* [Screenshots and graphics](#screenshots-and-graphics)
+  * [Default settings when creating screenshots](#default-settings-when-creating-screenshots)
+  * [Graphics in the XML structure](#graphics-in-the-xml-structure)
+* [git](#git)
 
 ## Information architecture
 
@@ -17,7 +23,7 @@ If you are new to DITA, we recommend the following information sources:
 * [Wikipedia entry on DITA](https://en.wikipedia.org/wiki/Darwin_Information_Typing_Architecture)
 * [DITA Style Guide by Oxygen](https://www.oxygenxml.com/dita/styleguide/webhelp-feedback/)
 
-### Linguistic guidelines
+## Linguistic guidelines
 
 The following guidelines are easy to understand, but it takes some conscious effort and practice to actually consistently apply them in writing.
 
@@ -61,7 +67,7 @@ Our guidelines for graphics in the ediarum Setup manual:
 * Graphic file names: Use the name of the software component as first part of the name. E.g.: oxygen_DB-verbindung.png
 * Responsive design: Readers will often look at both the manual and their eXist or Oxygen application on one screen. A narrow window (e.g. left half of the screen) must display the complete graphic and instructional text in a meaningful manner.
 
-### Default settings for screenshots
+### Default settings when creating screenshots
 
 When creating screenshots, use the following settings and default values:
 
